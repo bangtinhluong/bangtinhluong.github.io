@@ -248,7 +248,7 @@ function catCard(e,i){
     <div><label>Cách xử lý</label><textarea rows="2" data-c="${i}" data-f="fix">${esc(e.fix)}</textarea></div>
     <div><label>Kết luận</label><input data-c="${i}" data-f="end" value="${esc(e.end)}"></div>
     ${(e.alts||[]).map((a,j)=>`<div class="alt-box">
-      <div><label>Nguyên nhân khác #${j+1}: tên gọi (hiện ở ô nhập)</label><input data-c="${i}" data-a="${j}" data-f="label" value="${esc(a.label)}"></div>
+      <div><label>Thêm nguyên nhân khác #${j+1}: đặt tên nguyên nhân khác cho dễ nhớ, Báo lỗi (tiếng Trung / tên trên máy) và Tên lỗi vẫn được giữ nguyên,trong phần nhập số lượng lỗi sẽ hiện ra tên nguyên nhân do bạn đặt,chỉnh sửa nguyên nhân và cách xử lý theo ý muốn của bạn</label><input data-c="${i}" data-a="${j}" data-f="label" value="${esc(a.label)}"></div>
       <div><label>Nguyên nhân</label><textarea rows="2" data-c="${i}" data-a="${j}" data-f="cause">${esc(a.cause)}</textarea></div>
       <div><label>Cách xử lý</label><textarea rows="2" data-c="${i}" data-a="${j}" data-f="fix">${esc(a.fix)}</textarea></div>
       <div><label>Kết luận</label><input data-c="${i}" data-a="${j}" data-f="end" value="${esc(a.end)}"></div>
