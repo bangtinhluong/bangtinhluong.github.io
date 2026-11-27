@@ -145,23 +145,25 @@ const DEFAULT_CAT=[
  {id:'e5',cn:'上料平台有料检测异常',vi:'Kiểm tra vị trí lên liệu có liệu bất thường',cause:'Do sản xuất nhấc liệu ra máy phát hiện thiếu liệu',fix:'Đặt hộp về đúng vị trí xoá báo lỗi và khởi động',end:'OP'},
  
  {id:'e6',cn:'相机返回的喷码位置与设置的喷码位置相差过大',vi:'Máy ảnh phản hồi vị trí hộp bị lệch quá tiêu chuẩn',cause:'Do dùng băng dính dán tem lưu trình bị tuột',fix:'Bỏ qua và yêu cầu sản xuất dán và miết băng dính cho chắc chắn',end:'OP'},
- {id:'e7',cn:'下料横移载加紧失败',vi:'Xi lanh kẹp xuống liệu thất bại',cause:'Do băng dính bị tuột mắc vào trục x1 kéo hộp lệch vị trí',fix:'Đặt hộp về đúng vị trí xi lanh kẹp liệu',end:'OP'},
- {id:'e8',cn:'复检扫码枪返回数据超时',vi:'Vị trí phụ kiểm sảo mã lỗi quá thời gian',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
+ {id:'e10',cn:'下料横移载加紧失败',vi:'Xi lanh kẹp xuống liệu thất bại',cause:'Do băng dính bị tuột mắc vào trục x1 kéo hộp lệch vị trí',fix:'Đặt hộp về đúng vị trí xi lanh kẹp liệu',end:'OP'},
+ {id:'e14',cn:'移载无杆气缸送料位超时',vi:'Vị trí cấp liệu của xi lanh quá thời gian',cause:'Xi lanh sử dụng trong thời gian dài,các bộ phận bị hao mòn,hoạt động nặng nề',fix:'Thay xi lanh mới',end:'Machine'},
  
- {id:'e9',cn:'上料扫码枪连接失败',vi:'Súng sảo mã lên liệu liên kết thất bại',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
- {id:'e10',cn:'墨水已用完',vi:'Mực đã dùng hết',cause:'Lọ mực chạy sản xuất đã được dùng hết',fix:'Thay thế lọ mực mới',end:''},
- {id:'e12',cn:'盒子放入后大小盒感应都有信号',vi:'Cảm biến hộp to hộp nhỏ đều nhận được tín hiệu',cause:'Cảm biến có bụi bẩn dị vật',fix:'Lau sạch bụi bẩn dị vật bám trong cảm biến',end:'Machine'},
- {id:'e14',cn:'盒子高度对比异常',vi:'Đối chiếu hộp cao bất thường',cause:'Thẻ lưu trình hộp cao nhưng dán vào hộp thấp',fix:'Dán thẻ lưu trình vào hộp cao',end:'OP'},
- {id:'e16',cn:'下料工位有残留盒子',vi:'Vị trí xuống liệu có hộp',cause:'Hộp ở vị trí xuông liệu chưa được nhấc ra',fix:'Nhấc hộp ra khỏi vị trí',end:''},
- {id:'e18',cn:'相机连接失败',vi:'Camera kết nối thất bại',cause:'Mất liên kết với camera',fix:'Rút dây liên kết cắm lại,mở phần mềm để liên kết lại',end:'Machine'},
- {id:'e20',cn:'获取测高数据失败',vi:'Truy xuất dữ liệu đo độ cao thất bại',cause:'Mất kết nối với cảm biến đo độ cao',fix:'Liên kết lại cảm biến đo độ cao',end:'Machine'},
+ {id:'e18',cn:'复检扫码枪返回数据超时',vi:'Vị trí phụ kiểm sảo mã lỗi quá thời gian',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
  
- {id:'e22',cn:'压力校正失败',vi:'Hiệu chuẩn lực ép thất bại',cause:'Cảm biến đo lực bị hỏng',fix:'Thay thế cảm biến đo lực mới',end:'Machine'},
- {id:'e24',cn:'X1移动失败',vi:'Trục x1 báo động',cause:'Đường ray bị bẩn encoder đọc sai tín hiệu',fix:'Lau sạch đường ray trục x1',end:'Machine'},
- {id:'e26',cn:'喷码机急停被拍下/上料机急停被拍下',vi:'Dừng khẩn cấp được bật',cause:'Nút dừng khẩn cấp đã bị ấn xuống',fix:'Mở nút dừng khẩn cấp, reset lại chương trình máy tính',end:''},
- {id:'e28',cn:'喷码机安全门被打开/上料机安全门被打开',vi:'Cửa an toàn bị mở',cause:'Cửa an toàn bị mở',fix:'Đóng lại cửa an toàn',end:''},
+ {id:'e22',cn:'上料扫码枪连接失败',vi:'Súng sảo mã lên liệu liên kết thất bại',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
+ {id:'e26',cn:'墨水已用完',vi:'Mực đã dùng hết',cause:'Lọ mực chạy sản xuất đã được dùng hết',fix:'Thay thế lọ mực mới',end:''},
+ {id:'e30',cn:'盒子放入后大小盒感应都有信号',vi:'Cảm biến hộp to hộp nhỏ đều nhận được tín hiệu',cause:'Cảm biến có bụi bẩn dị vật',fix:'Lau sạch bụi bẩn dị vật bám trong cảm biến',end:'Machine'},
+ {id:'e34',cn:'盒子高度对比异常',vi:'Đối chiếu hộp cao bất thường',cause:'Thẻ lưu trình hộp cao nhưng dán vào hộp thấp',fix:'Dán thẻ lưu trình vào hộp cao',end:'OP'},
+ {id:'e38',cn:'下料工位有残留盒子',vi:'Vị trí xuống liệu có hộp',cause:'Hộp ở vị trí xuông liệu chưa được nhấc ra',fix:'Nhấc hộp ra khỏi vị trí',end:''},
+ {id:'e42',cn:'相机连接失败',vi:'Camera kết nối thất bại',cause:'Mất liên kết với camera',fix:'Rút dây liên kết cắm lại,mở phần mềm để liên kết lại',end:'Machine'},
+ {id:'e46',cn:'获取测高数据失败',vi:'Truy xuất dữ liệu đo độ cao thất bại',cause:'Mất kết nối với cảm biến đo độ cao',fix:'Liên kết lại cảm biến đo độ cao',end:'Machine'},
  
-  {id:'e30',cn:'阻挡气缸上升位超时/阻挡气缸下降位超时',vi:'Xi lanh chặn nâng lên thất bại',cause:'Cảm biến kẹp hộp không nhận được tín hiệu',fix:'Chỉnh lại tín hiệu cảm biến xi lanh',end:'Machine'}
+ {id:'e50',cn:'压力校正失败',vi:'Hiệu chuẩn lực ép thất bại',cause:'Cảm biến đo lực bị hỏng',fix:'Thay thế cảm biến đo lực mới',end:'Machine'},
+ {id:'e54',cn:'X1移动失败',vi:'Trục x1 báo động',cause:'Đường ray bị bẩn encoder đọc sai tín hiệu',fix:'Lau sạch đường ray trục x1',end:'Machine'},
+ {id:'e58',cn:'喷码机急停被拍下/上料机急停被拍下',vi:'Dừng khẩn cấp được bật',cause:'Nút dừng khẩn cấp đã bị ấn xuống',fix:'Mở nút dừng khẩn cấp, reset lại chương trình máy tính',end:''},
+ {id:'e72',cn:'喷码机安全门被打开/上料机安全门被打开',vi:'Cửa an toàn bị mở',cause:'Cửa an toàn bị mở',fix:'Đóng lại cửa an toàn',end:''},
+ 
+  {id:'e76',cn:'阻挡气缸上升位超时/阻挡气缸下降位超时',vi:'Xi lanh chặn nâng lên thất bại',cause:'Cảm biến kẹp hộp không nhận được tín hiệu',fix:'Chỉnh lại tín hiệu cảm biến xi lanh',end:'Machine'}
 ];
 function mondayISO(){const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w);return iso(d)}
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
