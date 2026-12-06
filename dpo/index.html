@@ -146,8 +146,11 @@ const DEFAULT_CAT=[
  
  {id:'e6',cn:'相机返回的喷码位置与设置的喷码位置相差过大',vi:'Máy ảnh phản hồi vị trí hộp bị lệch quá tiêu chuẩn',cause:'Do dùng băng dính dán tem lưu trình bị tuột',fix:'Bỏ qua và yêu cầu sản xuất dán và miết băng dính cho chắc chắn',end:'OP'},
  {id:'e10',cn:'下料横移载加紧失败',vi:'Xi lanh kẹp xuống liệu thất bại',cause:'Do băng dính bị tuột mắc vào trục x1 kéo hộp lệch vị trí',fix:'Đặt hộp về đúng vị trí xi lanh kẹp liệu',end:'OP'},
+ 
  {id:'e14',cn:'移载无杆气缸送料位超时',vi:'Vị trí cấp liệu của xi lanh quá thời gian',cause:'Xi lanh sử dụng trong thời gian dài,các bộ phận bị hao mòn,hoạt động nặng nề',fix:'Thay xi lanh mới',end:'Machine'},
  
+ {id:'e16',cn:'上料扫码失败',vi:'Xảo mã thất bại',cause:'',fix:'',end:'Machine'},
+ {id:'e17',cn:'上料扫码枪连接失败',vi:'Súng xảo mã liên kết thất bại',cause:'Mất kết nối với súng xảo mã',fix:'Liên kết lại với súng sảo mã',end:'Machine'},
  {id:'e18',cn:'复检扫码枪返回数据超时',vi:'Vị trí phụ kiểm sảo mã lỗi quá thời gian',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
  
  {id:'e22',cn:'上料扫码枪连接失败',vi:'Súng sảo mã lên liệu liên kết thất bại',cause:'Mất liên kết với súng sảo mã',fix:'Cắm lại dây liên kết chắc chắn kết nối lại với súng sảo mã',end:'Machine'},
@@ -157,13 +160,30 @@ const DEFAULT_CAT=[
  {id:'e38',cn:'下料工位有残留盒子',vi:'Vị trí xuống liệu có hộp',cause:'Hộp ở vị trí xuông liệu chưa được nhấc ra',fix:'Nhấc hộp ra khỏi vị trí',end:''},
  {id:'e42',cn:'相机连接失败',vi:'Camera kết nối thất bại',cause:'Mất liên kết với camera',fix:'Rút dây liên kết cắm lại,mở phần mềm để liên kết lại',end:'Machine'},
  {id:'e46',cn:'获取测高数据失败',vi:'Truy xuất dữ liệu đo độ cao thất bại',cause:'Mất kết nối với cảm biến đo độ cao',fix:'Liên kết lại cảm biến đo độ cao',end:'Machine'},
+ {id:'e47',cn:'测高仪连接失败',vi:'Liên kết đo độ cao thất bại',cause:'Mất kết nối với cảm biến đo độ cao',fix:'Liên kết lại cảm biến đo độ cao',end:'Machine'},
  
  {id:'e50',cn:'压力校正失败',vi:'Hiệu chuẩn lực ép thất bại',cause:'Cảm biến đo lực bị hỏng',fix:'Thay thế cảm biến đo lực mới',end:'Machine'},
  {id:'e54',cn:'X1移动失败',vi:'Trục x1 báo động',cause:'Đường ray bị bẩn encoder đọc sai tín hiệu',fix:'Lau sạch đường ray trục x1',end:'Machine'},
  {id:'e58',cn:'喷码机急停被拍下/上料机急停被拍下',vi:'Dừng khẩn cấp được bật',cause:'Nút dừng khẩn cấp đã bị ấn xuống',fix:'Mở nút dừng khẩn cấp, reset lại chương trình máy tính',end:''},
+ {id:'e64',cn:'喷码机连接失败',vi:'Kết nối với máy in phun thất bại',cause:'Máy in phun mất kết nối',fix:'Kết nối với máy in phun',end:'Machine'},
  {id:'e72',cn:'喷码机安全门被打开/上料机安全门被打开',vi:'Cửa an toàn bị mở',cause:'Cửa an toàn bị mở',fix:'Đóng lại cửa an toàn',end:''},
+ {id:'e76',cn:'墨水已用完',vi:'Mực in đã dùng hết',cause:'Lọ mực sản xuất đã dùng hết',fix:'Thay lọ mực mới',end:''},
+ {id:'e80',cn:'盒子放入后大小盒感应都有信号',vi:'Cảm biến hộp to hộp nhỏ đều có tín hiệu',cause:'Cảm biến bị bẩn',fix:'Lau sạch cảm biến',end:'Machine'},
+ {id:'e84',cn:'墨水已用完',vi:'Mực in đã dùng hết',cause:'Lọ mực sản xuất đã dùng hết',fix:'Thay lọ mực mới',end:''},
+ {id:'e88',cn:'SFC查询信息失败',vi:'Truy xuất thông tin SFC thất bại',cause:'',fix:'',end:''},
+ {id:'e92',cn:'压力校正失败',vi:'Hiệu chuẩn lực cân thất bại',cause:'',fix:'',end:''},
+ {id:'e96',cn:'喷码机安全门被打开/上料机安全门被打开',vi:'Cửa an toàn bị mở ra',cause:'',fix:'',end:''},
+ {id:'e100',cn:'相机连接失败',vi:'Kết nối camera thất bại',cause:'',fix:'',end:''},
+ {id:'e101',cn:'相机定位返回数据超时',vi:'Dữ liệu vị trí camera phản hồi quá thời gian',cause:'',fix:'',end:''},
+ {id:'e102',cn:'相机复检返回数据超时',vi:'Dữ liệu camera phụ kiểm phản hồi quá thời gian',cause:'',fix:'',end:''},
+ {id:'e103',cn:'定位相机NG',vi:'Định vị camera thất bại',cause:'',fix:'',end:''},
  
-  {id:'e76',cn:'阻挡气缸上升位超时/阻挡气缸下降位超时',vi:'Xi lanh chặn nâng lên thất bại',cause:'Cảm biến kẹp hộp không nhận được tín hiệu',fix:'Chỉnh lại tín hiệu cảm biến xi lanh',end:'Machine'}
+ {id:'e106',cn:'UV固化异常',vi:'Đèn UV bất thường',cause:'',fix:'',end:''},
+ {id:'e110',cn:'等离子运行超时',vi:'Plasma đã hết thời gian chờ',cause:'',fix:'',end:''},
+ 
+ 
+ 
+  {id:'e120',cn:'阻挡气缸上升位超时/阻挡气缸下降位超时',vi:'Xi lanh chặn nâng lên thất bại',cause:'Cảm biến kẹp hộp không nhận được tín hiệu',fix:'Chỉnh lại tín hiệu cảm biến xi lanh',end:'Machine'}
 ];
 function mondayISO(){const d=new Date();const w=(d.getDay()+6)%7;d.setDate(d.getDate()-w);return iso(d)}
 function iso(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
